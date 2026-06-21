@@ -274,20 +274,30 @@ if(!termos){
  return;
 }
 
-let mensagem = "Pedido de Análise - DiamanteConnect\n\n" +
+let mensagem = "Cadastro - Diamante Connect\n\n" +
+"• DADOS DO CLIENTE\n" +
 "Nome: " + nome + "\n" +
 "CPF: " + cpf + "\n" +
 "Nascimento: " + nascimento + "\n" +
 "E-mail: " + email + "\n" +
 "Telefone: " + telefone + "\n\n" +
+
+"• DADOS DA COMPRA\n" +
 "Aparelho: " + aparelho + "\n" +
 "Vencimento: " + vencimento + "\n\n" +
+
+"• ENDEREÇO\n" +
 "CEP: " + cep + "\n" +
-"Rua: " + rua + ", Nº " + numero + "\n" +
+"Rua: " + rua + "\n" +
 "Bairro: " + bairro + "\n" +
 "Cidade: " + cidade + "\n" +
 "Estado: " + estado + "\n\n" +
-"Observações: " + observacao;
+
+"• OBSERVAÇÕES\n" +
+observacao + "\n\n" +
+
+"• STATUS\n" +
+"Cadastro enviado para análise e aprovação.";
 
 let url = "https://wa.me/558582087849?text=" + encodeURIComponent(mensagem);
 
