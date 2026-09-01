@@ -21,697 +21,352 @@
 <style>
 
 :root{
-
     --primary:#0879e8;
-
     --primary-light:#35a0ff;
-
     --dark:#05070a;
-
     --dark2:#080c12;
-
     --card:#0d1219;
-
     --border:#17334d;
-
     --text:#fff;
-
     --muted:#9ba8b7;
-
     --green:#25d366;
-
 }
-
 
 *{
-
     margin:0;
-
     padding:0;
-
     box-sizing:border-box;
-
     font-family:'Poppins',sans-serif;
-
 }
-
 
 html{
-
     scroll-behavior:smooth;
-
 }
-
 
 body{
-
     min-height:100vh;
-
     background:
-
         radial-gradient(
-
             circle at 50% 0%,
-
             rgba(8,121,232,.16),
-
             transparent 35%
-
         ),
-
         linear-gradient(
-
             180deg,
-
             #05070a 0%,
-
             #080c12 50%,
-
             #05070a 100%
-
         );
-
     color:var(--text);
-
     overflow-x:hidden;
-
 }
-
 
 header{
-
     position:sticky;
-
     top:0;
-
     z-index:1000;
-
     width:100%;
-
     padding:14px 16px;
-
     display:flex;
-
     align-items:center;
-
     justify-content:center;
-
     gap:12px;
-
     background:rgba(5,7,10,.94);
-
     border-bottom:1px solid rgba(8,121,232,.35);
-
     backdrop-filter:blur(15px);
-
 }
-
 
 .logo{
-
     width:58px;
-
     height:58px;
-
     object-fit:contain;
-
     border-radius:50%;
-
 }
-
 
 .brand{
-
     text-align:left;
-
 }
-
 
 .brand h1{
-
     font-size:19px;
-
     font-weight:800;
-
     line-height:1.1;
-
 }
-
 
 .brand h1 span{
-
     color:var(--primary-light);
-
 }
-
 
 .brand p{
-
     color:var(--muted);
-
     font-size:8px;
-
     margin-top:4px;
-
     letter-spacing:.5px;
-
 }
-
 
 .container{
-
     width:100%;
-
     max-width:850px;
-
     margin:0 auto;
-
     padding:28px 14px 45px;
-
 }
-
 
 .title{
-
     text-align:center;
-
     margin-bottom:24px;
-
 }
-
 
 .badge{
-
     display:inline-block;
-
     padding:6px 13px;
-
     border:1px solid rgba(8,121,232,.5);
-
     border-radius:30px;
-
     color:var(--primary-light);
-
     font-size:8px;
-
     font-weight:800;
-
     letter-spacing:1.2px;
-
     margin-bottom:11px;
-
 }
-
 
 .title h2{
-
     font-size:clamp(25px,7vw,38px);
-
     line-height:1.1;
-
     margin-bottom:8px;
-
 }
-
 
 .title h2 span{
-
     color:var(--primary-light);
-
 }
-
 
 .title p{
-
     color:var(--muted);
-
     font-size:9px;
-
     line-height:1.7;
-
 }
-
 
 .form-card{
-
     background:linear-gradient(145deg,#101720,#090e14);
-
     border:1px solid var(--border);
-
     border-radius:20px;
-
     padding:17px;
-
     box-shadow:0 18px 55px rgba(0,0,0,.35);
-
 }
-
 
 .form-section{
-
     padding-bottom:20px;
-
     margin-bottom:20px;
-
     border-bottom:1px solid rgba(255,255,255,.07);
-
 }
-
 
 .form-section:last-of-type{
-
     border-bottom:0;
-
     margin-bottom:5px;
-
 }
-
 
 .section-heading{
-
     display:flex;
-
     align-items:center;
-
     gap:11px;
-
     margin-bottom:18px;
-
 }
-
 
 .section-icon{
-
     width:38px;
-
     height:38px;
-
     display:flex;
-
     align-items:center;
-
     justify-content:center;
-
     background:rgba(8,121,232,.12);
-
     border:1px solid rgba(8,121,232,.3);
-
     border-radius:11px;
-
     font-size:17px;
-
 }
-
 
 .section-heading h3{
-
     font-size:14px;
-
     margin-bottom:2px;
-
 }
-
 
 .section-heading p{
-
     color:var(--muted);
-
     font-size:8px;
-
 }
-
 
 .field{
-
     width:100%;
-
     margin-bottom:13px;
-
 }
-
 
 .field:last-child{
-
     margin-bottom:0;
-
 }
-
 
 .field-row{
-
     display:grid;
-
     grid-template-columns:1fr 1fr;
-
     gap:12px;
-
 }
-
 
 label{
-
     display:block;
-
     color:#dce4ec;
-
     font-size:9px;
-
     font-weight:600;
-
     margin-bottom:6px;
-
 }
-
 
 input,
-
 select,
-
 textarea{
-
     width:100%;
-
     padding:13px;
-
     border-radius:11px;
-
     border:1px solid rgba(23,51,77,.9);
-
     background:#0b1118;
-
     color:#fff;
-
     outline:none;
-
     font-size:10px;
-
     transition:.2s;
-
 }
-
 
 input::placeholder,
-
 textarea::placeholder{
-
     color:#596675;
-
 }
-
 
 input:focus,
-
 select:focus,
-
 textarea:focus{
-
     border-color:var(--primary);
-
     box-shadow:0 0 0 2px rgba(8,121,232,.10);
-
 }
-
 
 select{
-
     appearance:auto;
-
     cursor:pointer;
-
 }
-
 
 textarea{
-
     min-height:90px;
-
     resize:vertical;
-
     line-height:1.6;
-
 }
-
-
-.photo-box{
-
-    padding:12px;
-
-    border:1px dashed rgba(53,160,255,.5);
-
-    border-radius:11px;
-
-    background:rgba(8,121,232,.04);
-
-}
-
-
-.photo-preview{
-
-    display:none;
-
-    width:100%;
-
-    max-height:260px;
-
-    object-fit:contain;
-
-    margin-top:10px;
-
-    border-radius:10px;
-
-    border:1px solid rgba(255,255,255,.08);
-
-}
-
-
-.photo-help{
-
-    display:block;
-
-    color:var(--muted);
-
-    font-size:8px;
-
-    margin-top:6px;
-
-    line-height:1.5;
-
-}
-
 
 .terms{
-
     display:flex;
-
     align-items:flex-start;
-
     gap:9px;
-
     margin-top:15px;
-
     padding:13px;
-
     background:rgba(8,121,232,.04);
-
     border:1px solid rgba(23,51,77,.7);
-
     border-radius:11px;
-
 }
-
 
 .terms input{
-
     width:16px;
-
     height:16px;
-
     margin:1px 0 0;
-
     padding:0;
-
     flex-shrink:0;
-
     accent-color:var(--primary);
-
     box-shadow:none;
-
 }
-
 
 .terms label{
-
     margin:0;
-
     color:var(--muted);
-
     font-size:8px;
-
     line-height:1.6;
-
     cursor:pointer;
-
 }
-
 
 button{
-
     width:100%;
-
     padding:15px;
-
     margin-top:15px;
-
     border:0;
-
     border-radius:11px;
-
     background:linear-gradient(135deg,#0879e8,#35a0ff);
-
     color:#fff;
-
     font-size:10px;
-
     font-weight:800;
-
     letter-spacing:.3px;
-
     cursor:pointer;
-
     transition:.2s;
-
     box-shadow:0 8px 25px rgba(8,121,232,.18);
-
 }
-
 
 button:hover{
-
     transform:translateY(-2px);
-
     box-shadow:0 12px 30px rgba(8,121,232,.28);
-
 }
-
 
 button:active{
-
     transform:translateY(0);
-
 }
-
 
 .security{
-
     text-align:center;
-
     margin-top:15px;
-
     padding:12px;
-
     border:1px solid rgba(37,211,102,.12);
-
     border-radius:10px;
-
     background:rgba(37,211,102,.04);
-
 }
-
 
 .security strong{
-
     display:block;
-
     color:#dce7e1;
-
     font-size:9px;
-
     margin-bottom:4px;
-
 }
-
 
 .security span{
-
     color:#718080;
-
     font-size:8px;
-
     line-height:1.6;
-
 }
-
 
 .footer{
-
     padding:25px 15px 35px;
-
     text-align:center;
-
     border-top:1px solid rgba(255,255,255,.05);
-
     color:#65717e;
-
     font-size:8px;
-
     line-height:1.8;
-
 }
-
 
 .footer strong{
-
     display:block;
-
     color:#9ba8b7;
-
     font-size:10px;
-
     margin-bottom:3px;
-
 }
-
 
 @media(max-width:600px){
 
     .field-row{
-
         grid-template-columns:1fr;
-
         gap:0;
-
     }
-
 
     .container{
-
         padding:22px 10px 35px;
-
     }
-
 
     .form-card{
-
         padding:14px;
-
         border-radius:17px;
-
     }
-
 
     header{
-
         padding:11px 13px;
-
     }
 
-
     .logo{
-
         width:50px;
-
         height:50px;
-
     }
 
 }
@@ -727,27 +382,19 @@ button:active{
 <header>
 
     <img
-
         src="logo.webp"
-
         class="logo"
-
         alt="Diamond Connect">
 
 
     <div class="brand">
 
         <h1>
-
             Diamond <span>Connect</span>
-
         </h1>
 
-
         <p>
-
             TECNOLOGIA • SEGURANÇA • CONFIANÇA
-
         </p>
 
     </div>
@@ -761,25 +408,16 @@ button:active{
     <div class="title">
 
         <div class="badge">
-
             💎 DIAMOND CONNECT • OFICIAL
-
         </div>
 
-
         <h2>
-
             Ficha de <span>Análise</span>
-
         </h2>
 
-
         <p>
-
             Preencha seus dados abaixo para iniciarmos
-
             a análise da sua solicitação.
-
         </p>
 
     </div>
@@ -793,53 +431,35 @@ button:active{
 
             <div class="section-heading">
 
-
                 <div class="section-icon">
-
                     👤
-
                 </div>
-
 
                 <div>
 
                     <h3>
-
                         Dados Pessoais
-
                     </h3>
 
-
                     <p>
-
                         Informe seus dados para análise.
-
                     </p>
 
                 </div>
-
 
             </div>
 
 
             <div class="field">
 
-
                 <label for="nome">
-
                     Nome completo
-
                 </label>
 
-
                 <input
-
                     id="nome"
-
                     type="text"
-
                     placeholder="Digite seu nome completo">
-
 
             </div>
 
@@ -849,97 +469,61 @@ button:active{
 
                 <div class="field">
 
-
                     <label for="cpf">
-
                         CPF
-
                     </label>
 
-
                     <input
-
                         id="cpf"
-
                         type="text"
-
                         inputmode="numeric"
-
                         maxlength="14"
-
                         placeholder="000.000.000-00">
-
 
                 </div>
 
 
                 <div class="field">
 
-
                     <label for="nascimento">
-
                         Data de nascimento
-
                     </label>
 
-
                     <input
-
                         id="nascimento"
-
                         type="date">
-
 
                 </div>
 
-
             </div>
 
 
             <div class="field">
-
 
                 <label for="email">
-
                     E-mail
-
                 </label>
 
-
                 <input
-
                     id="email"
-
                     type="email"
-
                     placeholder="seuemail@email.com">
-
 
             </div>
 
 
             <div class="field">
 
-
                 <label for="telefone">
-
                     Telefone (WhatsApp)
-
                 </label>
 
-
                 <input
-
                     id="telefone"
-
                     type="tel"
-
                     inputmode="numeric"
-
                     maxlength="15"
-
                     placeholder="(11) 99999-9999">
-
 
             </div>
 
@@ -952,238 +536,117 @@ button:active{
 
             <div class="section-heading">
 
-
                 <div class="section-icon">
-
                     📱
-
                 </div>
-
 
                 <div>
 
                     <h3>
-
                         Dados da Compra
-
                     </h3>
 
-
                     <p>
-
                         Informe o produto que deseja adquirir.
-
                     </p>
 
                 </div>
-
 
             </div>
 
 
             <div class="field">
 
-
                 <label for="aparelho">
-
                     Aparelho / Produto
-
                 </label>
-
 
                 <select id="aparelho">
 
-
                     <option value="">
-
                         Selecione o produto
-
                     </option>
 
-
                     <option>iPhone 11</option>
-
                     <option>iPhone 11 Pro</option>
-
                     <option>iPhone 11 Pro Max</option>
-
                     <option>iPhone 12</option>
-
                     <option>iPhone 12 Pro</option>
-
                     <option>iPhone 12 Pro Max</option>
-
                     <option>iPhone 13</option>
-
                     <option>iPhone 13 Pro</option>
-
                     <option>iPhone 13 Pro Max</option>
-
                     <option>iPhone 14</option>
-
                     <option>iPhone 14 Plus</option>
-
                     <option>iPhone 14 Pro</option>
-
                     <option>iPhone 14 Pro Max</option>
-
                     <option>iPhone 15</option>
-
                     <option>iPhone 15 Plus</option>
-
                     <option>iPhone 15 Pro</option>
-
                     <option>iPhone 15 Pro Max</option>
-
                     <option>iPhone 16</option>
-
                     <option>iPhone 16 Plus</option>
-
                     <option>iPhone 16 Pro</option>
-
                     <option>iPhone 16 Pro Max</option>
-
                     <option>iPhone 17</option>
-
                     <option>iPhone 17 Air</option>
-
                     <option>iPhone 17 Pro</option>
-
                     <option>iPhone 17 Pro Max</option>
-
                     <option>Nintendo Switch 3</option>
-
                     <option>PlayStation 5</option>
-
                     <option>Outro produto</option>
 
-
                 </select>
-
 
             </div>
 
 
             <div class="field">
 
-
                 <label for="formaPagamento">
-
                     Forma de pagamento
-
                 </label>
-
 
                 <select id="formaPagamento">
 
-
                     <option value="">
-
                         Selecione
-
                     </option>
 
-
                     <option>
-
                         À vista
-
                     </option>
-
 
                     <option>
-
                         Parcelado
-
                     </option>
-
 
                 </select>
-
 
             </div>
 
 
             <div class="field">
 
-
                 <label for="vencimento">
-
                     Dia de vencimento
-
                 </label>
-
 
                 <select id="vencimento">
 
-
                     <option value="">
-
                         Selecione
-
                     </option>
 
-
                     <option>Dia 5</option>
-
                     <option>Dia 10</option>
-
                     <option>Dia 15</option>
-
                     <option>Dia 20</option>
-
                     <option>Dia 25</option>
-
                     <option>Dia 30</option>
-
 
                 </select>
 
-
-            </div>
-
-
-            <div class="field">
-
-
-                <label for="foto">
-
-                    Foto do aparelho / produto
-
-                </label>
-
-
-                <div class="photo-box">
-
-
-                    <input
-
-                        id="foto"
-
-                        type="file"
-
-                        accept="image/*">
-
-
-                    <span class="photo-help">
-
-                        Envie uma foto do aparelho ou produto para auxiliar na análise.
-
-                    </span>
-
-
-                    <img
-
-                        id="fotoPreview"
-
-                        class="photo-preview"
-
-                        alt="Prévia da foto">
-
-
-                </div>
-
-
             </div>
 
 
@@ -1195,80 +658,52 @@ button:active{
 
             <div class="section-heading">
 
-
                 <div class="section-icon">
-
                     📍
-
                 </div>
-
 
                 <div>
 
                     <h3>
-
                         Endereço
-
                     </h3>
 
-
                     <p>
-
                         Informe o endereço para análise e entrega.
-
                     </p>
 
                 </div>
-
 
             </div>
 
 
             <div class="field">
-
 
                 <label for="cep">
-
                     CEP
-
                 </label>
 
-
                 <input
-
                     id="cep"
-
                     type="text"
-
                     inputmode="numeric"
-
                     maxlength="9"
-
                     placeholder="00000-000">
-
 
             </div>
 
 
             <div class="field">
 
-
                 <label for="rua">
-
                     Rua / Avenida
-
                 </label>
 
-
                 <input
-
                     id="rua"
-
                     type="text"
-
                     placeholder="Digite seu endereço">
 
-
             </div>
 
 
@@ -1276,45 +711,29 @@ button:active{
 
 
                 <div class="field">
-
 
                     <label for="numero">
-
                         Número
-
                     </label>
 
-
                     <input
-
                         id="numero"
-
                         type="text"
-
                         placeholder="Número">
-
 
                 </div>
 
 
                 <div class="field">
 
-
                     <label for="bairro">
-
                         Bairro
-
                     </label>
 
-
                     <input
-
                         id="bairro"
-
                         type="text"
-
                         placeholder="Bairro">
-
 
                 </div>
 
@@ -1327,46 +746,29 @@ button:active{
 
                 <div class="field">
 
-
                     <label for="cidade">
-
                         Cidade
-
                     </label>
 
-
                     <input
-
                         id="cidade"
-
                         type="text"
-
                         placeholder="Cidade">
-
 
                 </div>
 
 
                 <div class="field">
 
-
                     <label for="estado">
-
                         Estado
-
                     </label>
 
-
                     <input
-
                         id="estado"
-
                         type="text"
-
                         maxlength="2"
-
                         placeholder="UF">
-
 
                 </div>
 
@@ -1382,51 +784,34 @@ button:active{
 
             <div class="section-heading">
 
-
                 <div class="section-icon">
-
                     📝
-
                 </div>
-
 
                 <div>
 
                     <h3>
-
                         Observações
-
                     </h3>
 
-
                     <p>
-
                         Alguma informação adicional?
-
                     </p>
 
                 </div>
-
 
             </div>
 
 
             <div class="field">
 
-
                 <label for="observacao">
-
                     Observações
-
                 </label>
 
-
                 <textarea
-
                     id="observacao"
-
                     placeholder="Digite alguma observação, se necessário..."></textarea>
-
 
             </div>
 
@@ -1436,55 +821,37 @@ button:active{
 
         <div class="terms">
 
-
             <input
-
                 type="checkbox"
-
                 id="termos">
-
 
             <label for="termos">
 
-
                 Declaro que as informações fornecidas são verdadeiras e autorizo a Diamond Connect a realizar a análise dos dados informados para prosseguimento da solicitação.
 
-
             </label>
-
 
         </div>
 
 
         <button
-
             type="button"
-
             onclick="enviar()">
 
-
             📲 ENVIAR FICHA PARA ANÁLISE
-
 
         </button>
 
 
         <div class="security">
 
-
             <strong>
-
                 🔒 Seus dados serão enviados com segurança
-
             </strong>
 
-
             <span>
-
                 Após o envio, nossa equipe receberá sua ficha diretamente pelo WhatsApp para dar continuidade ao atendimento.
-
             </span>
-
 
         </div>
 
@@ -1494,28 +861,19 @@ button:active{
 
     <footer class="footer">
 
-
         <strong>
-
             Diamond Connect
-
         </strong>
-
 
         Tecnologia • Segurança • Confiança
 
-
         <br>
-
 
         São Paulo - SP
 
-
         <br>
 
-
         CNPJ 45.145.228/0001-08
-
 
     </footer>
 
@@ -1528,19 +886,13 @@ button:active{
 
 /* CPF */
 
-
 document.getElementById("cpf").addEventListener("input", function(e){
-
 
     let v = e.target.value.replace(/\D/g,"");
 
-
     if(v.length > 11){
-
         v = v.slice(0,11);
-
     }
-
 
     v = v.replace(/(\d{3})(\d)/,"$1.$2");
 
@@ -1548,9 +900,7 @@ document.getElementById("cpf").addEventListener("input", function(e){
 
     v = v.replace(/(\d{3})(\d{1,2})$/,"$1-$2");
 
-
     e.target.value = v;
-
 
 });
 
@@ -1558,65 +908,42 @@ document.getElementById("cpf").addEventListener("input", function(e){
 
 /* TELEFONE */
 
-
 document.getElementById("telefone").addEventListener("input", function(e){
-
 
     let v = e.target.value.replace(/\D/g,"");
 
-
     if(v.length > 11){
-
         v = v.slice(0,11);
-
     }
-
 
     if(v.length > 10){
 
-
         v = v.replace(
-
             /^(\d{2})(\d{5})(\d{4}).*/,
-
             "($1) $2-$3"
-
         );
-
 
     }
 
     else if(v.length > 6){
 
-
         v = v.replace(
-
             /^(\d{2})(\d{4})(\d{0,4}).*/,
-
             "($1) $2-$3"
-
         );
-
 
     }
 
     else if(v.length > 2){
 
-
         v = v.replace(
-
             /^(\d{2})(\d{0,5})/,
-
             "($1) $2"
-
         );
-
 
     }
 
-
     e.target.value = v;
-
 
 });
 
@@ -1624,37 +951,24 @@ document.getElementById("telefone").addEventListener("input", function(e){
 
 /* CEP */
 
-
 document.getElementById("cep").addEventListener("input", function(e){
-
 
     let v = e.target.value.replace(/\D/g,"");
 
-
     if(v.length > 8){
-
         v = v.slice(0,8);
-
     }
-
 
     if(v.length > 5){
 
-
         v = v.replace(
-
             /^(\d{5})(\d{1,3})$/,
-
             "$1-$2"
-
         );
-
 
     }
 
-
     e.target.value = v;
-
 
 });
 
@@ -1662,136 +976,54 @@ document.getElementById("cep").addEventListener("input", function(e){
 
 /* BUSCAR CEP */
 
-
 document.getElementById("cep").addEventListener("blur", function(){
-
 
     let cep = this.value.replace(/\D/g,"");
 
-
     if(cep.length !== 8){
-
         return;
-
     }
 
-
     fetch(
-
         "https://viacep.com.br/ws/" +
-
         cep +
-
         "/json/"
-
     )
 
-
     .then(function(response){
-
         return response.json();
-
     })
 
-
     .then(function(data){
-
 
         if(data.erro){
 
             alert("CEP não encontrado.");
 
             return;
-
         }
 
-
         document.getElementById("rua").value =
-
             data.logradouro || "";
 
-
         document.getElementById("bairro").value =
-
             data.bairro || "";
 
-
         document.getElementById("cidade").value =
-
             data.localidade || "";
 
-
         document.getElementById("estado").value =
-
             data.uf || "";
-
 
     })
 
-
     .catch(function(){
 
-
         alert(
-
             "Não foi possível consultar o CEP."
-
         );
 
-
     });
-
-
-});
-
-
-
-/* PRÉVIA DA FOTO */
-
-
-document.getElementById("foto").addEventListener("change", function(){
-
-
-    const file = this.files[0];
-
-    const preview =
-
-        document.getElementById("fotoPreview");
-
-
-    if(!file){
-
-
-        preview.style.display = "none";
-
-        preview.removeAttribute("src");
-
-        return;
-
-    }
-
-
-    if(!file.type.startsWith("image/")){
-
-
-        alert("Selecione uma imagem.");
-
-        this.value = "";
-
-        preview.style.display = "none";
-
-        return;
-
-    }
-
-
-    preview.src =
-
-        URL.createObjectURL(file);
-
-
-    preview.style.display = "block";
-
 
 });
 
@@ -1799,284 +1031,163 @@ document.getElementById("foto").addEventListener("change", function(){
 
 /* ENVIO PARA WHATSAPP */
 
-
 function enviar(){
 
-
     let nome =
-
         document.getElementById("nome").value.trim();
 
-
     let cpf =
-
         document.getElementById("cpf").value.trim();
 
-
     let nascimento =
-
         document.getElementById("nascimento").value;
 
-
     let email =
-
         document.getElementById("email").value.trim();
 
-
     let telefone =
-
         document.getElementById("telefone").value.trim();
 
-
     let aparelho =
-
         document.getElementById("aparelho").value;
 
-
     let formaPagamento =
-
         document.getElementById("formaPagamento").value;
 
-
     let vencimento =
-
         document.getElementById("vencimento").value;
 
-
-    let foto =
-
-        document.getElementById("foto").files[0];
-
-
     let cep =
-
         document.getElementById("cep").value.trim();
 
-
     let rua =
-
         document.getElementById("rua").value.trim();
 
-
     let numero =
-
         document.getElementById("numero").value.trim();
 
-
     let bairro =
-
         document.getElementById("bairro").value.trim();
 
-
     let cidade =
-
         document.getElementById("cidade").value.trim();
 
-
     let estado =
-
         document.getElementById("estado").value.trim();
 
-
     let observacao =
-
         document.getElementById("observacao").value.trim();
 
-
     let termos =
-
         document.getElementById("termos").checked;
-
 
 
     if(!nome || !cpf || !telefone || !aparelho){
 
-
         alert(
-
             "Preencha os campos obrigatórios."
-
         );
-
 
         return;
 
     }
-
 
 
     if(cpf.length < 14){
 
-
         alert(
-
             "CPF incompleto."
-
         );
-
 
         return;
 
     }
-
 
 
     if(!termos){
 
-
         alert(
-
             "Você precisa aceitar os termos para continuar."
-
         );
-
 
         return;
 
     }
 
 
-
     let mensagem =
 
-
         "📋 FICHA DE ANÁLISE\n" +
-
         "Diamond Connect\n\n" +
 
-
         "👤 DADOS DO CLIENTE\n" +
-
         "Nome: " + nome + "\n" +
-
         "CPF: " + cpf + "\n" +
-
         "Nascimento: " +
-
         (nascimento || "Não informado") +
-
         "\n" +
-
         "E-mail: " +
-
         (email || "Não informado") +
-
         "\n" +
-
         "Telefone: " +
-
         telefone +
-
         "\n\n" +
-
 
         "📱 DADOS DA COMPRA\n" +
-
         "Aparelho/Produto: " +
-
         aparelho +
-
         "\n" +
-
         "Forma de pagamento: " +
-
         (formaPagamento || "Não informado") +
-
         "\n" +
-
         "Dia de vencimento: " +
-
         (vencimento || "Não informado") +
-
-        "\n" +
-
-        "Foto do produto: " +
-
-        (foto ?
-
-            "Selecionada — anexar no WhatsApp" :
-
-            "Não enviada") +
-
         "\n\n" +
-
 
         "📍 ENDEREÇO\n" +
-
         "CEP: " +
-
         (cep || "Não informado") +
-
         "\n" +
-
         "Rua: " +
-
         (rua || "Não informado") +
-
         "\n" +
-
         "Número: " +
-
         (numero || "Não informado") +
-
         "\n" +
-
         "Bairro: " +
-
         (bairro || "Não informado") +
-
         "\n" +
-
         "Cidade: " +
-
         (cidade || "Não informado") +
-
         "\n" +
-
         "Estado: " +
-
         (estado || "Não informado") +
-
         "\n\n" +
-
 
         "📝 OBSERVAÇÕES\n" +
-
         (observacao || "Nenhuma") +
-
         "\n\n" +
 
-
         "✅ STATUS\n" +
-
         "Cliente declarou que as informações fornecidas são verdadeiras e aceitou os termos.\n\n" +
-
 
         "📌 Ficha enviada para análise da Diamond Connect.";
 
 
-
     let numeroWhatsApp =
-
         "5511932587246";
 
 
     let url =
-
         "https://wa.me/" +
-
         numeroWhatsApp +
-
         "?text=" +
-
         encodeURIComponent(mensagem);
 
 
     window.location.href = url;
 
-
 }
-
 
 </script>
 
