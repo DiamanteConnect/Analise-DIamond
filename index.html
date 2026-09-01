@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
 
 <meta charset="UTF-8">
@@ -46,7 +47,6 @@ html{
 }
 
 body{
-
     min-height:100vh;
 
     background:
@@ -63,28 +63,22 @@ body{
         );
 
     color:var(--text);
-
     overflow-x:hidden;
 }
-
 
 /* HEADER */
 
 header{
-
     position:sticky;
     top:0;
-
     z-index:1000;
 
     width:100%;
-
     padding:14px 16px;
 
     display:flex;
     align-items:center;
     justify-content:center;
-
     gap:12px;
 
     background:rgba(5,7,10,.94);
@@ -97,12 +91,9 @@ header{
 }
 
 .logo{
-
     width:58px;
     height:58px;
-
     object-fit:contain;
-
     border-radius:50%;
 }
 
@@ -111,11 +102,8 @@ header{
 }
 
 .brand h1{
-
     font-size:19px;
-
     font-weight:800;
-
     line-height:1.1;
 }
 
@@ -124,42 +112,29 @@ header{
 }
 
 .brand p{
-
     color:var(--muted);
-
     font-size:8px;
-
     margin-top:4px;
-
     letter-spacing:.5px;
 }
-
 
 /* CONTAINER */
 
 .container{
-
     width:100%;
-
     max-width:850px;
-
     margin:0 auto;
-
     padding:28px 14px 45px;
 }
-
 
 /* TITLE */
 
 .title{
-
     text-align:center;
-
     margin-bottom:24px;
 }
 
 .badge{
-
     display:inline-block;
 
     padding:6px 13px;
@@ -173,21 +148,15 @@ header{
     color:var(--primary-light);
 
     font-size:8px;
-
     font-weight:800;
-
     letter-spacing:1.2px;
 
     margin-bottom:11px;
 }
 
 .title h2{
-
-    font-size:
-        clamp(25px,7vw,38px);
-
+    font-size:clamp(25px,7vw,38px);
     line-height:1.1;
-
     margin-bottom:8px;
 }
 
@@ -196,19 +165,14 @@ header{
 }
 
 .title p{
-
     color:var(--muted);
-
     font-size:9px;
-
     line-height:1.7;
 }
-
 
 /* FORM CARD */
 
 .form-card{
-
     background:
         linear-gradient(
             145deg,
@@ -229,13 +193,10 @@ header{
         rgba(0,0,0,.35);
 }
 
-
 /* FORM SECTION */
 
 .form-section{
-
     padding-bottom:20px;
-
     margin-bottom:20px;
 
     border-bottom:
@@ -244,33 +205,24 @@ header{
 }
 
 .form-section:last-of-type{
-
     border-bottom:0;
-
     margin-bottom:5px;
 }
-
 
 /* SECTION HEADING */
 
 .section-heading{
-
     display:flex;
-
     align-items:center;
-
     gap:11px;
-
     margin-bottom:18px;
 }
 
 .section-icon{
-
     width:38px;
     height:38px;
 
     display:flex;
-
     align-items:center;
     justify-content:center;
 
@@ -287,26 +239,19 @@ header{
 }
 
 .section-heading h3{
-
     font-size:14px;
-
     margin-bottom:2px;
 }
 
 .section-heading p{
-
     color:var(--muted);
-
     font-size:8px;
 }
-
 
 /* FIELDS */
 
 .field{
-
     width:100%;
-
     margin-bottom:13px;
 }
 
@@ -315,25 +260,16 @@ header{
 }
 
 .field-row{
-
     display:grid;
-
-    grid-template-columns:
-        1fr 1fr;
-
+    grid-template-columns:1fr 1fr;
     gap:12px;
 }
 
 label{
-
     display:block;
-
     color:#dce4ec;
-
     font-size:9px;
-
     font-weight:600;
-
     margin-bottom:6px;
 }
 
@@ -364,14 +300,12 @@ textarea{
 
 input::placeholder,
 textarea::placeholder{
-
     color:#596675;
 }
 
 input:focus,
 select:focus,
 textarea:focus{
-
     border-color:var(--primary);
 
     box-shadow:
@@ -380,34 +314,24 @@ textarea:focus{
 }
 
 select{
-
     appearance:auto;
-
     cursor:pointer;
 }
 
 textarea{
-
     min-height:90px;
-
     resize:vertical;
-
     line-height:1.6;
 }
-
 
 /* TERMS */
 
 .terms{
-
     display:flex;
-
     align-items:flex-start;
-
     gap:9px;
 
     margin-top:15px;
-
     padding:13px;
 
     background:
@@ -421,7 +345,6 @@ textarea{
 }
 
 .terms input{
-
     width:16px;
     height:16px;
 
@@ -437,18 +360,15 @@ textarea{
 }
 
 .terms label{
-
     margin:0;
 
     color:var(--muted);
 
     font-size:8px;
-
     line-height:1.6;
 
     cursor:pointer;
 }
-
 
 /* BUTTON */
 
@@ -498,10 +418,8 @@ button:hover{
 }
 
 button:active{
-
     transform:translateY(0);
 }
-
 
 /* SECURITY */
 
@@ -543,7 +461,6 @@ button:active{
     line-height:1.6;
 }
 
-
 /* FOOTER */
 
 .footer{
@@ -573,24 +490,66 @@ button:active{
 
     margin-bottom:3px;
 }
-    </style>
+
+/* MOBILE */
+
+@media(max-width:600px){
+
+    .field-row{
+        grid-template-columns:1fr;
+        gap:0;
+    }
+
+    .container{
+        padding:22px 10px 35px;
+    }
+
+    .form-card{
+        padding:14px;
+        border-radius:17px;
+    }
+
+    header{
+        padding:11px 13px;
+    }
+
+    .logo{
+        width:50px;
+        height:50px;
+    }
+
+}
+
+</style>
+
 </head>
 
 <body>
 
 <header>
 
-    <img src="logo.webp" class="logo" alt="Diamond Connect">
+    <img
+        src="logo.webp"
+        class="logo"
+        alt="Diamond Connect">
 
     <div class="brand">
-        <h1>Diamond <span>Connect</span></h1>
-        <p>TECNOLOGIA • SEGURANÇA • CONFIANÇA</p>
+
+        <h1>
+            Diamond <span>Connect</span>
+        </h1>
+
+        <p>
+            TECNOLOGIA • SEGURANÇA • CONFIANÇA
+        </p>
+
     </div>
 
 </header>
 
 
 <main class="container">
+
 
     <div class="title">
 
@@ -619,11 +578,20 @@ button:active{
 
             <div class="section-heading">
 
-                <div class="section-icon">👤</div>
+                <div class="section-icon">
+                    👤
+                </div>
 
                 <div>
-                    <h3>Dados Pessoais</h3>
-                    <p>Informe seus dados para análise.</p>
+
+                    <h3>
+                        Dados Pessoais
+                    </h3>
+
+                    <p>
+                        Informe seus dados para análise.
+                    </p>
+
                 </div>
 
             </div>
@@ -655,6 +623,7 @@ button:active{
                         id="cpf"
                         type="text"
                         inputmode="numeric"
+                        maxlength="14"
                         placeholder="000.000.000-00">
 
                 </div>
@@ -699,6 +668,7 @@ button:active{
                     id="telefone"
                     type="tel"
                     inputmode="numeric"
+                    maxlength="15"
                     placeholder="(11) 99999-9999">
 
             </div>
@@ -706,36 +676,471 @@ button:active{
         </section>
 
 
-
-        <!-- COMPRA -->
+        <!-- DADOS DA COMPRA -->
 
         <section class="form-section">
 
+            <div class="section-heading">
 
-            <script>
+                <div class="section-icon">
+                    📱
+                </div>
 
-// CPF
-document.getElementById("cpf").addEventListener("input", function(e){
+                <div>
 
-    let v = e.target.value.replace(/\D/g,"");
+                    <h3>
+                        Dados da Compra
+                    </h3>
+
+                    <p>
+                        Informe o produto que deseja adquirir.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="field">
+
+                <label for="aparelho">
+                    Aparelho / Produto
+                </label>
+
+                <select id="aparelho">
+
+                    <option value="">
+                        Selecione o produto
+                    </option>
+
+                    <option>
+                        iPhone 11
+                    </option>
+
+                    <option>
+                        iPhone 11 Pro
+                    </option>
+
+                    <option>
+                        iPhone 11 Pro Max
+                    </option>
+
+                    <option>
+                        iPhone 12
+                    </option>
+
+                    <option>
+                        iPhone 12 Pro
+                    </option>
+
+                    <option>
+                        iPhone 12 Pro Max
+                    </option>
+
+                    <option>
+                        iPhone 13
+                    </option>
+
+                    <option>
+                        iPhone 13 Pro
+                    </option>
+
+                    <option>
+                        iPhone 13 Pro Max
+                    </option>
+
+                    <option>
+                        iPhone 14
+                    </option>
+
+                    <option>
+                        iPhone 14 Plus
+                    </option>
+
+                    <option>
+                        iPhone 14 Pro
+                    </option>
+
+                    <option>
+                        iPhone 14 Pro Max
+                    </option>
+
+                    <option>
+                        iPhone 15
+                    </option>
+
+                    <option>
+                        iPhone 15 Plus
+                    </option>
+
+                    <option>
+                        iPhone 15 Pro
+                    </option>
+
+                    <option>
+                        iPhone 15 Pro Max
+                    </option>
+
+                    <option>
+                        iPhone 16
+                    </option>
+
+                    <option>
+                        iPhone 16 Plus
+                    </option>
+
+                    <option>
+                        iPhone 16 Pro
+                    </option>
+
+                    <option>
+                        iPhone 16 Pro Max
+                    </option>
+
+                    <option>
+                        iPhone 17
+                    </option>
+
+                    <option>
+                        iPhone 17 Air
+                    </option>
+
+                    <option>
+                        iPhone 17 Pro
+                    </option>
+
+                    <option>
+                        iPhone 17 Pro Max
+                    </option>
+
+                    <option>
+                        Nintendo Switch 3
+                    </option>
+
+                    <option>
+                        Outro produto
+                    </option>
+
+                </select>
+
+            </div>
+
+
+            <div class="field">
+
+                <label for="vencimento">
+                    Forma / período desejado
+                </label>
+
+                <select id="vencimento">
+
+                    <option value="">
+                        Selecione
+                    </option>
+
+                    <option>
+                        À vista
+                    </option>
+
+                    <option>
+                        Parcelado
+                    </option>
+
+                    <option>
+                        A combinar
+                    </option>
+
+                </select>
+
+            </div>
+
+        </section>
+
+
+        <!-- ENDEREÇO -->
+
+        <section class="form-section">
+
+            <div class="section-heading">
+
+                <div class="section-icon">
+                    📍
+                </div>
+
+                <div>
+
+                    <h3>
+                        Endereço
+                    </h3>
+
+                    <p>
+                        Informe o endereço para análise e entrega.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="field">
+
+                <label for="cep">
+                    CEP
+                </label>
+
+                <input
+                    id="cep"
+                    type="text"
+                    inputmode="numeric"
+                    maxlength="9"
+                    placeholder="00000-000">
+
+            </div>
+
+
+            <div class="field">
+
+                <label for="rua">
+                    Rua / Avenida
+                </label>
+
+                <input
+                    id="rua"
+                    type="text"
+                    placeholder="Digite seu endereço">
+
+            </div>
+
+
+            <div class="field-row">
+
+                <div class="field">
+
+                    <label for="numero">
+                        Número
+                    </label>
+
+                    <input
+                        id="numero"
+                        type="text"
+                        placeholder="Número">
+
+                </div>
+
+
+                <div class="field">
+
+                    <label for="bairro">
+                        Bairro
+                    </label>
+
+                    <input
+                        id="bairro"
+                        type="text"
+                        placeholder="Bairro">
+
+                </div>
+
+            </div>
+
+
+            <div class="field-row">
+
+                <div class="field">
+
+                    <label for="cidade">
+                        Cidade
+                    </label>
+
+                    <input
+                        id="cidade"
+                        type="text"
+                        placeholder="Cidade">
+
+                </div>
+
+
+                <div class="field">
+
+                    <label for="estado">
+                        Estado
+                    </label>
+
+                    <input
+                        id="estado"
+                        type="text"
+                        maxlength="2"
+                        placeholder="UF">
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- OBSERVAÇÕES -->
+
+        <section class="form-section">
+
+            <div class="section-heading">
+
+                <div class="section-icon">
+                    📝
+                </div>
+
+                <div>
+
+                    <h3>
+                        Observações
+                    </h3>
+
+                    <p>
+                        Alguma informação adicional?
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="field">
+
+                <label for="observacao">
+                    Observações
+                </label>
+
+                <textarea
+                    id="observacao"
+                    placeholder="Digite alguma observação, se necessário..."></textarea>
+
+            </div>
+
+        </section>
+
+
+        <!-- TERMOS -->
+
+        <div class="terms">
+
+            <input
+                type="checkbox"
+                id="termos">
+
+            <label for="termos">
+
+                Declaro que as informações fornecidas são
+                verdadeiras e autorizo a Diamond Connect a
+                realizar a análise dos dados informados para
+                prosseguimento da solicitação.
+
+            </label>
+
+        </div>
+
+
+        <!-- BOTÃO -->
+
+        <button
+            type="button"
+            onclick="enviar()">
+
+            📲 ENVIAR FICHA PARA ANÁLISE
+
+        </button>
+
+
+        <!-- SEGURANÇA -->
+
+        <div class="security">
+
+            <strong>
+                🔒 Seus dados serão enviados com segurança
+            </strong>
+
+            <span>
+                Após o envio, nossa equipe receberá sua ficha
+                diretamente pelo WhatsApp para dar continuidade
+                ao atendimento.
+            </span>
+
+        </div>
+
+
+    </div>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <strong>
+            Diamond Connect
+        </strong>
+
+        Tecnologia • Segurança • Confiança
+
+        <br>
+
+        São Paulo - SP
+
+        <br>
+
+        CNPJ 45.145.228/0001-08
+
+    </footer>
+
+
+</main>
+
+
+<script>
+
+/* =========================
+   CPF
+========================= */
+
+document
+.getElementById("cpf")
+.addEventListener("input", function(e){
+
+    let v =
+        e.target.value.replace(/\D/g,"");
 
     if(v.length > 11){
         v = v.slice(0,11);
     }
 
-    v = v.replace(/(\d{3})(\d)/, "$1.$2");
-    v = v.replace(/(\d{3})(\d)/, "$1.$2");
-    v = v.replace(/(\d{3})(\d{1,2})$/, "$1-$2");
+    v = v.replace(
+        /(\d{3})(\d)/,
+        "$1.$2"
+    );
+
+    v = v.replace(
+        /(\d{3})(\d)/,
+        "$1.$2"
+    );
+
+    v = v.replace(
+        /(\d{3})(\d{1,2})$/,
+        "$1-$2"
+    );
 
     e.target.value = v;
 
 });
 
 
-// TELEFONE
-document.getElementById("telefone").addEventListener("input", function(e){
+/* =========================
+   TELEFONE
+========================= */
 
-    let v = e.target.value.replace(/\D/g,"");
+document
+.getElementById("telefone")
+.addEventListener("input", function(e){
+
+    let v =
+        e.target.value.replace(/\D/g,"");
 
     if(v.length > 11){
         v = v.slice(0,11);
@@ -762,11 +1167,33 @@ document.getElementById("telefone").addEventListener("input", function(e){
             "($1) $2"
         );
 
-    }else{
+    }
+
+    e.target.value = v;
+
+});
+
+
+/* =========================
+   CEP
+========================= */
+
+document
+.getElementById("cep")
+.addEventListener("input", function(e){
+
+    let v =
+        e.target.value.replace(/\D/g,"");
+
+    if(v.length > 8){
+        v = v.slice(0,8);
+    }
+
+    if(v.length > 5){
 
         v = v.replace(
-            /^(\d*)/,
-            "($1"
+            /^(\d{5})(\d{1,3})$/,
+            "$1-$2"
         );
 
     }
@@ -776,149 +1203,311 @@ document.getElementById("telefone").addEventListener("input", function(e){
 });
 
 
-// CEP
-function buscarCEP(){
+/* =========================
+   BUSCAR CEP
+========================= */
+
+document
+.getElementById("cep")
+.addEventListener("blur", function(){
 
     let cep =
-        document.getElementById("cep").value.replace(/\D/g,'');
+        this.value.replace(/\D/g,"");
 
-    if(cep.length == 8){
-
-        fetch(`https://viacep.com.br/ws/${cep}/json/`)
-        .then(r => r.json())
-        .then(d => {
-
-            document.getElementById("rua").value =
-                d.logradouro || "";
-
-            document.getElementById("bairro").value =
-                d.bairro || "";
-
-            document.getElementById("cidade").value =
-                d.localidade || "";
-
-            document.getElementById("estado").value =
-                d.uf || "";
-
-        })
-        .catch(() => {
-
-            alert("Não foi possível consultar o CEP.");
-
-        });
-
+    if(cep.length !== 8){
+        return;
     }
 
-}
+    fetch(
+        "https://viacep.com.br/ws/" +
+        cep +
+        "/json/"
+    )
+
+    .then(function(response){
+        return response.json();
+    })
+
+    .then(function(data){
+
+        if(data.erro){
+
+            alert(
+                "CEP não encontrado."
+            );
+
+            return;
+        }
+
+        document
+        .getElementById("rua")
+        .value =
+            data.logradouro || "";
+
+        document
+        .getElementById("bairro")
+        .value =
+            data.bairro || "";
+
+        document
+        .getElementById("cidade")
+        .value =
+            data.localidade || "";
+
+        document
+        .getElementById("estado")
+        .value =
+            data.uf || "";
+
+    })
+
+    .catch(function(){
+
+        alert(
+            "Não foi possível consultar o CEP."
+        );
+
+    });
+
+});
 
 
-// ENVIAR
+/* =========================
+   ENVIO
+========================= */
+
 function enviar(){
 
     let nome =
-        document.getElementById("nome").value;
+        document
+        .getElementById("nome")
+        .value
+        .trim();
+
 
     let cpf =
-        document.getElementById("cpf").value;
+        document
+        .getElementById("cpf")
+        .value
+        .trim();
+
 
     let nascimento =
-        document.getElementById("nascimento").value;
+        document
+        .getElementById("nascimento")
+        .value;
+
 
     let email =
-        document.getElementById("email").value;
+        document
+        .getElementById("email")
+        .value
+        .trim();
+
 
     let telefone =
-        document.getElementById("telefone").value;
+        document
+        .getElementById("telefone")
+        .value
+        .trim();
+
 
     let aparelho =
-        document.getElementById("aparelho").value;
+        document
+        .getElementById("aparelho")
+        .value;
+
 
     let vencimento =
-        document.getElementById("vencimento").value;
+        document
+        .getElementById("vencimento")
+        .value;
+
 
     let cep =
-        document.getElementById("cep").value;
+        document
+        .getElementById("cep")
+        .value
+        .trim();
+
 
     let rua =
-        document.getElementById("rua").value;
+        document
+        .getElementById("rua")
+        .value
+        .trim();
+
 
     let numero =
-        document.getElementById("numero").value;
+        document
+        .getElementById("numero")
+        .value
+        .trim();
+
 
     let bairro =
-        document.getElementById("bairro").value;
+        document
+        .getElementById("bairro")
+        .value
+        .trim();
+
 
     let cidade =
-        document.getElementById("cidade").value;
+        document
+        .getElementById("cidade")
+        .value
+        .trim();
+
 
     let estado =
-        document.getElementById("estado").value;
+        document
+        .getElementById("estado")
+        .value
+        .trim();
+
 
     let observacao =
-        document.getElementById("observacao").value;
+        document
+        .getElementById("observacao")
+        .value
+        .trim();
+
 
     let termos =
-        document.getElementById("termos").checked;
+        document
+        .getElementById("termos")
+        .checked;
 
 
-    if(!nome || !cpf || !telefone || !aparelho){
+    /* VALIDAÇÕES */
 
-        alert("Preencha os campos obrigatórios.");
+    if(
+        !nome ||
+        !cpf ||
+        !telefone ||
+        !aparelho
+    ){
+
+        alert(
+            "Preencha os campos obrigatórios."
+        );
 
         return;
-
     }
 
 
     if(cpf.length < 14){
 
-        alert("CPF incompleto.");
+        alert(
+            "CPF incompleto."
+        );
 
         return;
-
     }
 
 
     if(!termos){
 
-        alert("Você precisa aceitar os termos para continuar.");
+        alert(
+            "Você precisa aceitar os termos para continuar."
+        );
 
         return;
-
     }
 
 
+    /* MENSAGEM */
+
     let mensagem =
-        "Cadastro - Diamond Connect\n\n" +
 
-        "• DADOS DO CLIENTE\n" +
-        "Nome: " + nome + "\n" +
-        "CPF: " + cpf + "\n" +
-        "Nascimento: " + nascimento + "\n" +
-        "E-mail: " + email + "\n" +
-        "Telefone: " + telefone + "\n\n" +
+        "📋 FICHA DE ANÁLISE\n" +
+        "Diamond Connect\n\n" +
 
-        "• DADOS DA COMPRA\n" +
-        "Aparelho: " + aparelho + "\n" +
-        "Vencimento: " + vencimento + "\n\n" +
+        "👤 DADOS DO CLIENTE\n" +
 
-        "• ENDEREÇO\n" +
-        "CEP: " + cep + "\n" +
-        "Rua: " + rua + "\n" +
-        "Número: " + numero + "\n" +
-        "Bairro: " + bairro + "\n" +
-        "Cidade: " + cidade + "\n" +
-        "Estado: " + estado + "\n\n" +
+        "Nome: " +
+        nome +
+        "\n" +
 
-        "• OBSERVAÇÕES\n" +
-        observacao + "\n\n" +
+        "CPF: " +
+        cpf +
+        "\n" +
 
-        "• STATUS\n" +
-        "Cadastro enviado para análise e aprovação.";
+        "Nascimento: " +
+        (nascimento || "Não informado") +
+        "\n" +
+
+        "E-mail: " +
+        (email || "Não informado") +
+        "\n" +
+
+        "Telefone: " +
+        telefone +
+        "\n\n" +
+
+
+        "📱 DADOS DA COMPRA\n" +
+
+        "Aparelho/Produto: " +
+        aparelho +
+        "\n" +
+
+        "Forma/Período: " +
+        (vencimento || "Não informado") +
+        "\n\n" +
+
+
+        "📍 ENDEREÇO\n" +
+
+        "CEP: " +
+        (cep || "Não informado") +
+        "\n" +
+
+        "Rua: " +
+        (rua || "Não informado") +
+        "\n" +
+
+        "Número: " +
+        (numero || "Não informado") +
+        "\n" +
+
+        "Bairro: " +
+        (bairro || "Não informado") +
+        "\n" +
+
+        "Cidade: " +
+        (cidade || "Não informado") +
+        "\n" +
+
+        "Estado: " +
+        (estado || "Não informado") +
+        "\n\n" +
+
+
+        "📝 OBSERVAÇÕES\n" +
+
+        (observacao || "Nenhuma") +
+        "\n\n" +
+
+
+        "✅ STATUS\n" +
+
+        "Cliente declarou que as informações " +
+        "fornecidas são verdadeiras e aceitou os termos.\n\n" +
+
+        "📌 Ficha enviada para análise da Diamond Connect.";
+
+
+    /* WHATSAPP */
+
+    let numeroWhatsApp =
+        "5511967430104";
 
 
     let url =
-        "https://wa.me/558582087849?text=" +
+        "https://wa.me/" +
+        numeroWhatsApp +
+        "?text=" +
         encodeURIComponent(mensagem);
 
 
@@ -929,4 +1518,5 @@ function enviar(){
 </script>
 
 </body>
-        </html>
+
+</html>
